@@ -1,17 +1,24 @@
 export default function App() {
   return (
-    <div className="min-h-screen bg-gray-100 flex flex-col items-center justify-center">
-      <h1 className="text-4xl font-bold text-blue-600 mb-6">
-        ¡Hola, soy Samuel! 🚀
-      </h1>
+    <div className="min-h-screen bg-gray-100">
+      {/* Barra superior */}
+      <nav className="bg-purple-300 text-white px-6 py-4 flex justify-between items-center shadow">
+        {/* Logo o nombre */}
+        <h1 className="text-2xl font-bold">Mi Página</h1>
 
-      <p className="text-lg text-gray-700 mb-4">
-        Esta es mi primera página con React + Tailwind.
-      </p>
+        {/* Links de navegación */}
+        <ul className="flex gap-6">
+          <li className="hover:text-gray-200 cursor-pointer">Inicio</li>
+        </ul>
+      </nav>
 
-      <button className="px-6 py-3 bg-blue-500 text-white rounded-lg shadow hover:bg-blue-600 transition">
-        Haz clic aquí
-      </button>
+      {/* Contenido principal */}
+      <div className="p-6">
+        <h2 className="text-xl font-semibold">Bienvenido 👋</h2>
+        <p className="mt-2 text-gray-700">
+          contenido de página
+        </p>
+      </div>
     </div>
   );
 }
